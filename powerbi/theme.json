@@ -1,0 +1,25 @@
+{
+  "name": "Food Delivery Operations Clean Theme",
+  "dataColors": [
+    "#2563EB",
+    "#DC2626",
+    "#F59E0B",
+    "#10B981",
+    "#7C3AED",
+    "#0EA5E9",
+    "#64748B",
+    "#EC4899"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#2563EB",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }],
+        "title": [{ "fontColor": { "solid": { "color": "#0F172A" } }, "fontSize": 12 }]
+      }
+    }
+  }
+}

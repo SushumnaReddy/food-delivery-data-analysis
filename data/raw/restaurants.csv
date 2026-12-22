@@ -1,0 +1,121 @@
+restaurant_id,restaurant_name,city,cuisine,avg_prep_time_min,restaurant_rating,restaurant_lat,restaurant_lon
+REST_0001,Spice Corner #001,Mumbai,Biryani,14.8,4.6,19.025965,72.892051
+REST_0002,Royal Express #002,Delhi,Burgers,9.2,4.0,28.592774,77.233415
+REST_0003,Craft Works #003,Mumbai,Biryani,16.3,3.6,18.958435,72.920467
+REST_0004,Noodle Co. #004,Bengaluru,Biryani,18.1,4.1,12.930739,77.531046
+REST_0005,Spice House #005,Bengaluru,Indian,15.3,4.0,13.086777,77.61234
+REST_0006,Royal Works #006,Bengaluru,Burgers,8.8,4.9,12.944571,77.581474
+REST_0007,Flame Hub #007,Bengaluru,Indian,14.4,4.3,12.947586,77.594351
+REST_0008,Royal Bowl #008,Delhi,Desserts,6.0,4.3,28.623299,77.120815
+REST_0009,Green Kitchen #009,Pune,Chinese,10.2,3.6,18.530239,73.896379
+REST_0010,Oven Co. #010,Bengaluru,Pizza,14.5,3.5,12.950871,77.642171
+REST_0011,Bistro Express #011,Bengaluru,South Indian,13.5,4.5,12.997796,77.634549
+REST_0012,Green Table #012,Bengaluru,Burgers,11.4,4.6,12.933835,77.580685
+REST_0013,Urban Co. #013,Mumbai,Biryani,17.3,3.9,19.068002,72.859233
+REST_0014,Fresh Table #014,Delhi,Biryani,15.0,4.0,28.61066,77.254159
+REST_0015,Green Kitchen #015,Hyderabad,Chinese,22.4,3.9,17.452295,78.501918
+REST_0016,Flame House #016,Mumbai,Healthy Bowls,11.8,3.4,19.079917,72.864245
+REST_0017,Urban Works #017,Pune,Desserts,6.0,4.5,18.496351,73.789423
+REST_0018,Curry Grill #018,Bengaluru,Chinese,15.6,4.3,12.935218,77.572021
+REST_0019,Noodle Hub #019,Hyderabad,South Indian,10.1,4.5,17.446734,78.4946
+REST_0020,Spice Hub #020,Bengaluru,Biryani,14.8,4.3,12.953955,77.528742
+REST_0021,Urban Hub #021,Bengaluru,Chinese,11.9,4.1,12.852117,77.610148
+REST_0022,Tandoor Corner #022,Mumbai,Biryani,19.3,4.3,19.068742,72.895882
+REST_0023,Craft Table #023,Mumbai,Healthy Bowls,8.5,3.8,19.075165,72.802392
+REST_0024,Fresh Table #024,Bengaluru,Pizza,13.0,4.3,12.97431,77.705446
+REST_0025,Craft Corner #025,Bengaluru,Burgers,12.6,3.8,12.986892,77.594268
+REST_0026,Noodle Express #026,Hyderabad,Biryani,17.9,3.7,17.420596,78.445778
+REST_0027,Golden Bowl #027,Delhi,Burgers,9.1,4.6,28.574271,77.21246
+REST_0028,Bistro Works #028,Bengaluru,Desserts,6.0,4.2,12.976084,77.571944
+REST_0029,Craft Table #029,Delhi,Burgers,12.2,4.1,28.638035,77.167839
+REST_0030,Royal Kitchen #030,Bengaluru,Indian,17.3,3.7,12.936354,77.580107
+REST_0031,Tandoor Corner #031,Hyderabad,South Indian,10.1,4.1,17.446375,78.600962
+REST_0032,Royal Grill #032,Hyderabad,Biryani,10.5,3.7,17.396695,78.521882
+REST_0033,Royal Bowl #033,Delhi,South Indian,11.6,4.5,28.641694,77.263768
+REST_0034,Street Bowl #034,Bengaluru,Desserts,13.2,4.4,12.984788,77.562454
+REST_0035,Bistro Express #035,Delhi,Pizza,11.4,3.8,28.646953,77.166048
+REST_0036,Oven Works #036,Delhi,Burgers,12.8,4.9,28.657252,77.227575
+REST_0037,Oven Grill #037,Bengaluru,Chinese,15.5,4.1,12.909956,77.55987
+REST_0038,Street Grill #038,Delhi,Desserts,7.3,4.9,28.614485,77.274409
+REST_0039,Fresh Hub #039,Bengaluru,Desserts,8.1,4.1,12.928264,77.638573
+REST_0040,Flame Bowl #040,Bengaluru,Pizza,14.8,4.2,12.961544,77.62673
+REST_0041,Green Kitchen #041,Pune,Biryani,16.9,4.1,18.500039,73.891667
+REST_0042,Golden Express #042,Mumbai,Biryani,14.5,4.3,19.085634,72.821642
+REST_0043,Noodle House #043,Delhi,Desserts,11.0,4.2,28.624293,77.172598
+REST_0044,Tandoor Grill #044,Delhi,Desserts,6.0,3.8,28.662637,77.256421
+REST_0045,Flame Corner #045,Hyderabad,Healthy Bowls,11.6,4.5,17.3987,78.498274
+REST_0046,Craft House #046,Mumbai,Indian,17.7,4.4,19.10169,72.9288
+REST_0047,Green Table #047,Hyderabad,Chinese,13.5,3.9,17.333135,78.419165
+REST_0048,Bistro Co. #048,Bengaluru,Biryani,15.9,3.6,13.07576,77.510573
+REST_0049,Wok Kitchen #049,Bengaluru,Pizza,17.9,4.2,12.93141,77.579533
+REST_0050,Flame Express #050,Bengaluru,Chinese,13.1,4.0,12.938734,77.604341
+REST_0051,Curry Corner #051,Delhi,Biryani,14.0,4.4,28.675255,77.246294
+REST_0052,Golden Table #052,Mumbai,Burgers,8.3,4.2,19.04622,72.91606
+REST_0053,Flame Works #053,Bengaluru,Pizza,12.6,4.1,12.936868,77.669359
+REST_0054,Noodle Table #054,Bengaluru,Indian,11.5,4.5,13.051045,77.612824
+REST_0055,Spice House #055,Pune,Healthy Bowls,7.8,4.9,18.537378,73.931011
+REST_0056,Street Corner #056,Bengaluru,South Indian,12.2,4.5,13.028611,77.562755
+REST_0057,Spice Hub #057,Mumbai,Burgers,6.9,4.2,19.075125,72.835733
+REST_0058,Urban Bowl #058,Mumbai,Biryani,12.8,4.2,19.149459,72.813344
+REST_0059,Green Works #059,Mumbai,Biryani,15.1,4.5,19.078633,72.98336
+REST_0060,Golden Bowl #060,Bengaluru,Pizza,13.7,4.1,12.980558,77.56759
+REST_0061,Bistro Works #061,Pune,Pizza,11.8,4.9,18.435018,73.914324
+REST_0062,Royal Works #062,Delhi,Desserts,8.8,4.0,28.60707,77.235474
+REST_0063,Oven Corner #063,Bengaluru,Burgers,8.8,4.1,13.011425,77.573696
+REST_0064,Craft Table #064,Delhi,Desserts,10.3,4.4,28.654382,77.222828
+REST_0065,Street Works #065,Mumbai,Healthy Bowls,6.5,3.7,19.100828,72.845744
+REST_0066,Urban Hub #066,Hyderabad,Healthy Bowls,10.9,4.6,17.409619,78.477601
+REST_0067,Urban Table #067,Hyderabad,Burgers,10.5,4.6,17.366644,78.498473
+REST_0068,Noodle Works #068,Hyderabad,Indian,15.9,4.2,17.415688,78.472738
+REST_0069,Noodle Hub #069,Pune,Burgers,6.0,4.0,18.606454,73.904635
+REST_0070,Urban Kitchen #070,Mumbai,Indian,16.7,4.4,19.128115,72.913325
+REST_0071,Urban Kitchen #071,Bengaluru,Burgers,6.0,4.9,12.940138,77.594203
+REST_0072,Urban Works #072,Hyderabad,South Indian,12.2,4.0,17.347853,78.472238
+REST_0073,Bistro Bowl #073,Delhi,Burgers,12.1,4.5,28.594401,77.218172
+REST_0074,Flame Express #074,Bengaluru,Burgers,8.5,4.1,12.906436,77.531264
+REST_0075,Royal Bowl #075,Hyderabad,Healthy Bowls,10.7,4.2,17.293332,78.557351
+REST_0076,Royal House #076,Mumbai,Desserts,9.5,4.8,19.090522,72.840475
+REST_0077,Craft Co. #077,Pune,Biryani,13.0,4.4,18.455348,73.818714
+REST_0078,Tandoor Co. #078,Pune,South Indian,11.3,3.9,18.530484,73.857267
+REST_0079,Curry Kitchen #079,Pune,Healthy Bowls,10.3,4.9,18.622809,73.87498
+REST_0080,Spice Co. #080,Delhi,Biryani,20.1,3.9,28.653154,77.21725
+REST_0081,Green House #081,Bengaluru,South Indian,13.9,3.5,12.964502,77.533622
+REST_0082,Royal Hub #082,Bengaluru,Burgers,13.2,4.0,12.986979,77.679028
+REST_0083,Golden Co. #083,Delhi,Healthy Bowls,13.5,4.1,28.647288,77.27545
+REST_0084,Bistro Bowl #084,Hyderabad,Pizza,8.7,4.7,17.438075,78.465587
+REST_0085,Curry House #085,Pune,Burgers,6.0,3.9,18.532804,73.869243
+REST_0086,Green Works #086,Bengaluru,Healthy Bowls,10.2,4.4,12.971836,77.596714
+REST_0087,Spice Works #087,Mumbai,Biryani,17.0,4.8,19.014413,72.901797
+REST_0088,Urban Hub #088,Mumbai,Indian,19.3,4.2,19.090954,72.844018
+REST_0089,Tandoor Bowl #089,Mumbai,Pizza,16.4,4.3,19.083649,72.929596
+REST_0090,Royal Co. #090,Mumbai,Healthy Bowls,8.8,4.5,19.105042,72.939288
+REST_0091,Golden Co. #091,Bengaluru,Indian,17.5,4.1,12.893711,77.659595
+REST_0092,Tandoor Corner #092,Mumbai,Indian,19.6,3.7,19.143606,72.881034
+REST_0093,Bistro Co. #093,Hyderabad,Healthy Bowls,10.7,3.6,17.384338,78.522538
+REST_0094,Golden Hub #094,Pune,Healthy Bowls,7.8,4.5,18.427365,73.85269
+REST_0095,Royal Kitchen #095,Bengaluru,Chinese,15.1,4.1,12.922044,77.616545
+REST_0096,Oven Table #096,Mumbai,Indian,13.5,3.9,19.031642,72.900382
+REST_0097,Spice Grill #097,Bengaluru,Indian,15.2,3.3,12.907066,77.585981
+REST_0098,Flame Works #098,Delhi,Healthy Bowls,11.2,4.1,28.582412,77.218629
+REST_0099,Spice Works #099,Hyderabad,Pizza,12.0,3.7,17.351861,78.512778
+REST_0100,Curry Express #100,Mumbai,Biryani,18.6,4.1,19.007816,72.939209
+REST_0101,Noodle House #101,Bengaluru,Biryani,14.1,4.6,13.009913,77.550143
+REST_0102,Tandoor House #102,Delhi,Burgers,6.0,4.3,28.608144,77.166001
+REST_0103,Noodle Grill #103,Bengaluru,Burgers,7.5,4.0,12.963189,77.592449
+REST_0104,Noodle House #104,Mumbai,Indian,15.0,4.8,19.151921,72.917374
+REST_0105,Craft Grill #105,Bengaluru,Desserts,6.8,4.8,13.078445,77.640254
+REST_0106,Street Corner #106,Bengaluru,South Indian,13.6,4.9,12.932197,77.532374
+REST_0107,Craft Table #107,Mumbai,Burgers,9.5,4.1,19.077246,72.883431
+REST_0108,Bistro Co. #108,Bengaluru,Burgers,8.8,3.9,12.942321,77.572679
+REST_0109,Craft Corner #109,Bengaluru,Pizza,14.6,4.2,12.858976,77.625409
+REST_0110,Fresh House #110,Hyderabad,Healthy Bowls,12.9,3.8,17.359045,78.520693
+REST_0111,Wok Grill #111,Pune,Indian,17.6,3.9,18.612349,73.929583
+REST_0112,Urban Works #112,Bengaluru,Biryani,9.4,4.2,12.937253,77.51338
+REST_0113,Flame Corner #113,Bengaluru,Burgers,7.3,4.3,12.903007,77.630498
+REST_0114,Street Table #114,Mumbai,Pizza,11.1,4.1,19.046667,72.879833
+REST_0115,Street Hub #115,Bengaluru,Biryani,17.1,4.5,12.944511,77.628811
+REST_0116,Bistro Express #116,Delhi,South Indian,12.6,4.1,28.502676,77.17314
+REST_0117,Curry Works #117,Hyderabad,Healthy Bowls,12.9,4.8,17.392638,78.490723
+REST_0118,Noodle Works #118,Hyderabad,Chinese,11.6,4.0,17.400192,78.468166
+REST_0119,Craft Works #119,Bengaluru,Indian,8.8,4.3,12.996057,77.641171
+REST_0120,Street House #120,Hyderabad,Chinese,7.3,3.8,17.439055,78.468337

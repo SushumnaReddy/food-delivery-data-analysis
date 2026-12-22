@@ -1,0 +1,25 @@
+order_hour,hour_label,meal_slot,meal_slot_sort,is_peak_hour
+0,00:00,Late Night (23-05),5,0
+1,01:00,Late Night (23-05),5,0
+2,02:00,Late Night (23-05),5,0
+3,03:00,Late Night (23-05),5,0
+4,04:00,Late Night (23-05),5,0
+5,05:00,Late Night (23-05),5,0
+6,06:00,Breakfast (06-10),1,0
+7,07:00,Breakfast (06-10),1,0
+8,08:00,Breakfast (06-10),1,0
+9,09:00,Breakfast (06-10),1,0
+10,10:00,Breakfast (06-10),1,0
+11,11:00,Lunch (11-14),2,0
+12,12:00,Lunch (11-14),2,1
+13,13:00,Lunch (11-14),2,1
+14,14:00,Lunch (11-14),2,1
+15,15:00,Afternoon (15-17),3,0
+16,16:00,Afternoon (15-17),3,0
+17,17:00,Afternoon (15-17),3,0
+18,18:00,Dinner (18-22),4,0
+19,19:00,Dinner (18-22),4,1
+20,20:00,Dinner (18-22),4,1
+21,21:00,Dinner (18-22),4,1
+22,22:00,Dinner (18-22),4,0
+23,23:00,Late Night (23-05),5,0

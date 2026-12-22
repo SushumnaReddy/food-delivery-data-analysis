@@ -1,0 +1,156 @@
+{
+  "n_orders": 14957,
+  "distance_bands": {
+    "01. Short (<2.5 km)": {
+      "orders": 5352,
+      "delay_rate_pct": 45.03,
+      "avg_delivery_min": 27.25,
+      "avg_rating": 4.28
+    },
+    "02. Medium (2.5-5 km)": {
+      "orders": 5683,
+      "delay_rate_pct": 54.64,
+      "avg_delivery_min": 35.81,
+      "avg_rating": 4.11
+    },
+    "03. Long (5-8 km)": {
+      "orders": 2871,
+      "delay_rate_pct": 60.85,
+      "avg_delivery_min": 46.18,
+      "avg_rating": 3.94
+    },
+    "04. Very Long (8+ km)": {
+      "orders": 1051,
+      "delay_rate_pct": 69.84,
+      "avg_delivery_min": 60.04,
+      "avg_rating": 3.65
+    }
+  },
+  "chi_square_tests": {
+    "multiple_deliveries": {
+      "chi2": 2562.3,
+      "df": 3,
+      "cramers_v": 0.4139,
+      "n": 14957
+    },
+    "traffic_density": {
+      "chi2": 1178.41,
+      "df": 3,
+      "cramers_v": 0.2816,
+      "n": 14864
+    },
+    "cuisine": {
+      "chi2": 1270.07,
+      "df": 7,
+      "cramers_v": 0.2914,
+      "n": 14957
+    },
+    "is_festival": {
+      "chi2": 603.91,
+      "df": 1,
+      "cramers_v": 0.2009,
+      "n": 14957
+    },
+    "vehicle_type": {
+      "chi2": 417.2,
+      "df": 3,
+      "cramers_v": 0.167,
+      "n": 14957
+    },
+    "weather": {
+      "chi2": 227.11,
+      "df": 5,
+      "cramers_v": 0.1238,
+      "n": 14830
+    },
+    "distance_band": {
+      "chi2": 332.36,
+      "df": 3,
+      "cramers_v": 0.1491,
+      "n": 14957
+    },
+    "city": {
+      "chi2": 235.74,
+      "df": 4,
+      "cramers_v": 0.1255,
+      "n": 14957
+    },
+    "is_peak_hour": {
+      "chi2": 332.07,
+      "df": 1,
+      "cramers_v": 0.149,
+      "n": 14957
+    }
+  },
+  "correlations": {
+    "delay_min_vs_rating": -0.8099,
+    "delivery_time_vs_rating": -0.7096,
+    "distance_km_vs_delivery_time": 0.6768,
+    "prep_time_vs_delivery_time": 0.4391
+  },
+  "logistic_regression": {
+    "n_train": 11790,
+    "n_test": 2948,
+    "accuracy": 0.8572,
+    "precision": 0.8796,
+    "recall": 0.8513,
+    "f1_score": 0.8652,
+    "roc_auc": 0.937,
+    "feature_importance": [
+      {
+        "feature": "prep_time_min",
+        "std_log_odds": 2.3054,
+        "odds_ratio_per_sd": 10.028,
+        "abs_effect": 2.3054
+      },
+      {
+        "feature": "multiple_deliveries",
+        "std_log_odds": 1.9366,
+        "odds_ratio_per_sd": 6.935,
+        "abs_effect": 1.9366
+      },
+      {
+        "feature": "traffic_severity",
+        "std_log_odds": 1.1394,
+        "odds_ratio_per_sd": 3.125,
+        "abs_effect": 1.1394
+      },
+      {
+        "feature": "is_festival",
+        "std_log_odds": 0.8555,
+        "odds_ratio_per_sd": 2.353,
+        "abs_effect": 0.8555
+      },
+      {
+        "feature": "distance_km",
+        "std_log_odds": 0.8311,
+        "odds_ratio_per_sd": 2.296,
+        "abs_effect": 0.8311
+      },
+      {
+        "feature": "is_bicycle",
+        "std_log_odds": 0.7316,
+        "odds_ratio_per_sd": 2.078,
+        "abs_effect": 0.7316
+      },
+      {
+        "feature": "weather_severity",
+        "std_log_odds": 0.6944,
+        "odds_ratio_per_sd": 2.003,
+        "abs_effect": 0.6944
+      },
+      {
+        "feature": "is_peak_hour",
+        "std_log_odds": -0.573,
+        "odds_ratio_per_sd": 0.564,
+        "abs_effect": 0.573
+      },
+      {
+        "feature": "driver_experience_months",
+        "std_log_odds": -0.2596,
+        "odds_ratio_per_sd": 0.771,
+        "abs_effect": 0.2596
+      }
+    ]
+  }
+}

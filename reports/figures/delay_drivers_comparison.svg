@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect width="960" height="520" fill="#FFFFFF" rx="8"/>
+<text x="32" y="34" font-size="18" font-weight="700" fill="#111827">Key Operational &amp; External Factors Associated with Delayed Deliveries</text>
+<text x="32" y="54" font-size="12" fill="#6B7280">Percentage of orders exceeding promised SLA delivery time across each operational dimension</text>
+<text x="32" y="80" font-size="13.5" font-weight="700" fill="#1F2937">By Traffic Density</text>
+<text x="139" y="109" text-anchor="end" font-size="11.5" fill="#374151">Jam</text>
+<rect x="147" y="96" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="96" width="187.2" height="18" fill="#EF4444" rx="4" opacity="0.88"/>
+<text x="340.2" y="109" font-size="11" font-weight="600" fill="#111827">74.9%</text>
+<text x="139" y="136" text-anchor="end" font-size="11.5" fill="#374151">High</text>
+<rect x="147" y="123" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="123" width="157.2" height="18" fill="#EF4444" rx="4" opacity="0.88"/>
+<text x="310.2" y="136" font-size="11" font-weight="600" fill="#111827">62.9%</text>
+<text x="139" y="163" text-anchor="end" font-size="11.5" fill="#374151">Medium</text>
+<rect x="147" y="150" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="150" width="117.8" height="18" fill="#EF4444" rx="4" opacity="0.88"/>
+<text x="270.8" y="163" font-size="11" font-weight="600" fill="#111827">47.1%</text>
+<text x="139" y="190" text-anchor="end" font-size="11.5" fill="#374151">Low</text>
+<rect x="147" y="177" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="177" width="86.6" height="18" fill="#EF4444" rx="4" opacity="0.88"/>
+<text x="239.6" y="190" font-size="11" font-weight="600" fill="#111827">34.6%</text>
+<text x="496" y="80" font-size="13.5" font-weight="700" fill="#1F2937">By Weather Condition</text>
+<text x="603" y="109" text-anchor="end" font-size="11.5" fill="#374151">Stormy</text>
+<rect x="611" y="96" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="96" width="173.0" height="18" fill="#F59E0B" rx="4" opacity="0.88"/>
+<text x="790.0" y="109" font-size="11" font-weight="600" fill="#111827">69.2%</text>
+<text x="603" y="136" text-anchor="end" font-size="11.5" fill="#374151">Rainy</text>
+<rect x="611" y="123" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="123" width="157.4" height="18" fill="#F59E0B" rx="4" opacity="0.88"/>
+<text x="774.4" y="136" font-size="11" font-weight="600" fill="#111827">63.0%</text>
+<text x="603" y="163" text-anchor="end" font-size="11.5" fill="#374151">Fog</text>
+<rect x="611" y="150" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="150" width="146.2" height="18" fill="#F59E0B" rx="4" opacity="0.88"/>
+<text x="763.2" y="163" font-size="11" font-weight="600" fill="#111827">58.5%</text>
+<text x="603" y="190" text-anchor="end" font-size="11.5" fill="#374151">Windy</text>
+<rect x="611" y="177" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="177" width="129.8" height="18" fill="#F59E0B" rx="4" opacity="0.88"/>
+<text x="746.8" y="190" font-size="11" font-weight="600" fill="#111827">51.9%</text>
+<text x="603" y="217" text-anchor="end" font-size="11.5" fill="#374151">Cloudy</text>
+<rect x="611" y="204" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="204" width="126.4" height="18" fill="#F59E0B" rx="4" opacity="0.88"/>
+<text x="743.4" y="217" font-size="11" font-weight="600" fill="#111827">50.6%</text>
+<text x="603" y="244" text-anchor="end" font-size="11.5" fill="#374151">Sunny</text>
+<rect x="611" y="231" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="231" width="121.8" height="18" fill="#F59E0B" rx="4" opacity="0.88"/>
+<text x="738.8" y="244" font-size="11" font-weight="600" fill="#111827">48.7%</text>
+<text x="32" y="305" font-size="13.5" font-weight="700" fill="#1F2937">By Order Batching (Extra Stops)</text>
+<text x="139" y="334" text-anchor="end" font-size="11.5" fill="#374151">3</text>
+<rect x="147" y="321" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="321" width="245.3" height="18" fill="#7C3AED" rx="4" opacity="0.88"/>
+<text x="398.3" y="334" font-size="11" font-weight="600" fill="#111827">98.1%</text>
+<text x="139" y="361" text-anchor="end" font-size="11.5" fill="#374151">2</text>
+<rect x="147" y="348" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="348" width="214.7" height="18" fill="#7C3AED" rx="4" opacity="0.88"/>
+<text x="367.7" y="361" font-size="11" font-weight="600" fill="#111827">85.9%</text>
+<text x="139" y="388" text-anchor="end" font-size="11.5" fill="#374151">1</text>
+<rect x="147" y="375" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="375" width="155.0" height="18" fill="#7C3AED" rx="4" opacity="0.88"/>
+<text x="308.0" y="388" font-size="11" font-weight="600" fill="#111827">62.0%</text>
+<text x="139" y="415" text-anchor="end" font-size="11.5" fill="#374151">0</text>
+<rect x="147" y="402" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="147" y="402" width="84.3" height="18" fill="#7C3AED" rx="4" opacity="0.88"/>
+<text x="237.3" y="415" font-size="11" font-weight="600" fill="#111827">33.7%</text>
+<text x="496" y="305" font-size="13.5" font-weight="700" fill="#1F2937">By Vehicle Type</text>
+<text x="603" y="334" text-anchor="end" font-size="11.5" fill="#374151">Bicycle</text>
+<rect x="611" y="321" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="321" width="209.5" height="18" fill="#0EA5E9" rx="4" opacity="0.88"/>
+<text x="826.5" y="334" font-size="11" font-weight="600" fill="#111827">83.8%</text>
+<text x="603" y="361" text-anchor="end" font-size="11.5" fill="#374151">Electric Scooter</text>
+<rect x="611" y="348" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="348" width="150.8" height="18" fill="#0EA5E9" rx="4" opacity="0.88"/>
+<text x="767.8" y="361" font-size="11" font-weight="600" fill="#111827">60.3%</text>
+<text x="603" y="388" text-anchor="end" font-size="11.5" fill="#374151">Scooter</text>
+<rect x="611" y="375" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="375" width="137.2" height="18" fill="#0EA5E9" rx="4" opacity="0.88"/>
+<text x="754.2" y="388" font-size="11" font-weight="600" fill="#111827">54.9%</text>
+<text x="603" y="415" text-anchor="end" font-size="11.5" fill="#374151">Motorcycle</text>
+<rect x="611" y="402" width="250" height="18" fill="#F3F4F6" rx="4"/>
+<rect x="611" y="402" width="118.7" height="18" fill="#0EA5E9" rx="4" opacity="0.88"/>
+<text x="735.7" y="415" font-size="11" font-weight="600" fill="#111827">47.5%</text>
+</svg>
